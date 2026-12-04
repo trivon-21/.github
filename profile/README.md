@@ -1,4 +1,4 @@
-# trivon-21 — AirLux
+# trivon-21 - AirLux
 
 **AirLux** is a centralized, web-based **AC Sales & Service Management System** developed by **Team Trivon** (Faculty of Information Technology, University of Moratuwa). It unifies a customer-facing e-commerce storefront with an internal enterprise operations (ERP) and field-service platform for air conditioning sales, installation, warranty enforcement, Annual Maintenance Contracts (AMC), inventory control, and financial operations.
 
